@@ -9,7 +9,7 @@
     <link rel="canonical" href="https://levcode.ru/policy.html">
 
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.css?v=3">
+    <link rel="stylesheet" href="assets/css/main.css?v=6">
 
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -18,7 +18,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <meta name="theme-color" content="#0a0b0d">
+    <meta name="theme-color" content="#06070b">
 
     <script type="text/javascript">
         (function (m, e, t, r, i, k, a) {
@@ -33,23 +33,48 @@
     <noscript>
         <div><img src="https://mc.yandex.ru/watch/111801512" style="position:absolute; left:-9999px;" alt="" /></div>
     </noscript>
-    
 </head>
 
 <body>
-    <header>
-        <nav class="nav" aria-label="Основная навигация">
-            <a href="index.html" class="logo"><span>Lev</span><span class="dim">Code</span><span class="bar"></span></a>
-            <div class="nav-links">
-                <a href="index.html#works">Работы</a>
-                <a href="index.html#services">Услуги</a>
-                <a href="index.html#cycle">Процесс</a>
-                <a href="index.html#stages">Этапы</a>
-                <a href="index.html#faq">FAQ</a>
-                <a href="index.html#cta">Контакты</a>
+    <header class="site-header">
+        <span class="header__neck" aria-hidden="true"></span>
+        <div class="header__inner">
+            <a href="index.html" class="logo" data-intro aria-label="LevCode — на главную">
+                <span>Lev</span><span class="dim">Code</span><span class="bar" aria-hidden="true"></span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Основная навигация">
+                <a href="index.html#works" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Работы">Работы</span>
+                </a>
+                <a href="index.html#services" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Услуги">Услуги</span>
+                </a>
+                <a href="index.html#faq" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="FAQ">FAQ</span>
+                </a>
+                <a href="index.html#cta" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Контакты">Контакты</span>
+                </a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#modal" class="btn btn-primary nav-cta js-open-modal" data-intro>Обсудить проект</a>
+                <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav" data-intro>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <a href="#modal" class="btn btn-primary nav-cta js-open-modal">Обсудить проект</a>
-        </nav>
+        </div>
+
+        <div class="mobile-drawer" id="mobileNav" aria-hidden="true" data-lenis-prevent>
+            <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+                <a href="index.html#works" class="mobile-drawer__link">Работы <span>01</span></a>
+                <a href="index.html#services" class="mobile-drawer__link">Услуги <span>02</span></a>
+                <a href="index.html#faq" class="mobile-drawer__link">Вопросы <span>03</span></a>
+                <a href="#modal" class="btn btn-primary btn-lg mobile-drawer__cta js-open-modal">Обсудить проект</a>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -59,8 +84,7 @@
             <h2>1. Общие положения</h2>
             <p>1.1. Настоящая Политика обработки персональных данных (далее — Политика) составлена в соответствии с
                 Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных» и действует в отношении всех
-                персональных данных, которые Оператор может получить от посетителей сайта <a href="https://levcode.ru"
-                    style="color: var(--accent); text-decoration: underline;">https://levcode.ru</a> (далее — Сайт).</p>
+                персональных данных, которые Оператор может получить от посетителей сайта <a href="https://levcode.ru">https://levcode.ru</a> (далее — Сайт).</p>
             <p>1.2. Оператор рассматривает соблюдение прав и свобод человека при обработке персональных данных как
                 важнейшее условие своей деятельности и обеспечивает защиту данных пользователей при работе с Сайтом.</p>
             <p>1.3. Использование Сайта означает безоговорочное согласие пользователя с настоящей Политикой и указанными
@@ -122,46 +146,39 @@
             </ul>
 
             <h2>7. Использование файлов cookie</h2>
-            <p>7.1. Сайт использует файлы cookie и аналогичные технологии для обеспечения корректной работы Сайта и сбора статистики. Подробная информация об используемых файлах cookie, сервисах веб-аналитики (включая Яндекс.Метрику) и способах их блокировки приведена в <a href="cookie-policy.html" style="color: var(--accent); text-decoration: underline;">Политике использования файлов cookie</a>. Пользователь может в любой момент отключить cookie в настройках своего браузера, однако это может повлиять на работу некоторых функций Сайта.</p>
+            <p>7.1. Сайт использует файлы cookie и аналогичные технологии для обеспечения корректной работы Сайта и сбора статистики. Подробная информация об используемых файлах cookie, сервисах веб-аналитики (включая Яндекс.Метрику) и способах их блокировки приведена в <a href="cookie-policy.html">Политике использования файлов cookie</a>. Пользователь может в любой момент отключить cookie в настройках своего браузера, однако это может повлиять на работу некоторых функций Сайта.</p>
 
             <h2>8. Изменение Политики</h2>
             <p>8.1. Оператор вправе вносить изменения в настоящую Политику. Новая редакция вступает в силу с момента её
                 размещения на Сайте, если иное не предусмотрено новой редакцией.</p>
-            <p>8.2. Актуальная версия Политики всегда доступна по адресу: <a href="https://levcode.ru/policy.html"
-                    style="color: var(--accent); text-decoration: underline;">https://levcode.ru/policy.html</a>.</p>
+            <p>8.2. Актуальная версия Политики всегда доступна по адресу: <a href="https://levcode.ru/policy.html">https://levcode.ru/policy.html</a>.</p>
 
             <h2>9. Контакты</h2>
             <p>По всем вопросам, связанным с обработкой персональных данных, пользователь может обратиться к Оператору
-                по email: <a href="mailto:info@levcode.ru" style="color: var(--accent); text-decoration: underline;">info@levcode.ru</a>.
+                через <a href="#modal" class="js-open-modal">контактную форму Сайта</a>.
             </p>
         </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="footer-top">
             <div class="footer-brand">
-                <a href="index.html" class="logo"><span>Lev</span><span class="dim">Code</span><span
-                        class="bar"></span></a>
-                <p>Веб-студия полного цикла в России: проектирование, дизайн, вёрстка и SEO-продвижение сайтов для
-                    бизнеса.</p>
+                <a href="index.html" class="logo"><span>Lev</span><span class="dim">Code</span><span class="bar" aria-hidden="true"></span></a>
+                <p>Веб-студия полного цикла в России: проектирование, дизайн, вёрстка и SEO-продвижение сайтов для бизнеса.</p>
             </div>
-            <div class="footer-links">
-                <div class="footer-col">
-                    <h4>Разделы</h4>
-                    <a href="index.html#works">Работы</a>
-                    <a href="index.html#services">Услуги</a>
-                    <a href="index.html#cycle">Процесс</a>
-                </div>
-                <div class="footer-col">
-                    <h4>Ещё</h4>
-                    <a href="index.html#stages">Этапы работы</a>
-                    <a href="index.html#faq">Частые вопросы</a>
-                    <a href="#modal" class="js-open-modal">Обсудить проект</a>
-                </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <a href="index.html#works">Работы</a>
+                <a href="index.html#services">Услуги</a>
+            </div>
+            <div class="footer-col">
+                <h4>Ещё</h4>
+                <a href="index.html#faq">Частые вопросы</a>
+                <a href="#modal" class="js-open-modal">Обсудить проект</a>
             </div>
         </div>
         <div class="footer-bottom">
-            <span>© 2026 LevCode — разработка сайтов для бизнеса. Не является публичной офертой.</span>
+            <span>© 2026 LevCode – Все права защищены</span>
             <div class="footer-bottom-links">
                 <a href="policy.html">Политика конфиденциальности</a>
                 <a href="privacy.html">Согласие на обработку данных</a>
@@ -173,12 +190,11 @@
 
     <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-container" data-lenis-prevent>
-            <button class="modal-close" aria-label="Закрыть модальное окно">&times;</button>
+            <button type="button" class="modal-close" aria-label="Закрыть модальное окно">&times;</button>
             <div class="modal-content">
                 <span class="section-tag">Связь</span>
-                <h2 class="modal-title" id="modalTitle">Обсудить проект и расчет стоимости</h2>
-                <p class="modal-desc">Оставьте заявку, и мы свяжемся с вами в течение рабочего дня для консультации и
-                    расчета цены.</p>
+                <div class="modal-title" id="modalTitle">Обсудить проект и расчёт стоимости</div>
+                <p class="modal-desc">Оставьте заявку, и мы свяжемся с вами в течение рабочего дня для консультации и расчёта цены.</p>
                 <form class="modal-form" id="projectForm">
                     <div class="form-group">
                         <label for="f-name">Имя</label>
@@ -186,8 +202,7 @@
                     </div>
                     <div class="form-group">
                         <label for="f-contact">Telegram или email</label>
-                        <input type="text" id="f-contact" name="contact" placeholder="@LevCode или LevCode@example.com"
-                            required>
+                        <input type="text" id="f-contact" name="contact" placeholder="@LevCode или LevCode@example.com" required>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
@@ -209,10 +224,11 @@
                             <div class="select-wrapper">
                                 <select id="f-budget" name="budget" required>
                                     <option value="" disabled selected hidden>Укажите бюджет</option>
-                                    <option value="7500">до 7500 ₽</option>
-                                    <option value="7500-15000">от 7500 ₽ до 15000 ₽</option>
-                                    <option value="15000-30000">от 15000 ₽ до 30000 ₽</option>
-                                    <option value="other">другое/обсуждаемо</option>
+                                    <option value="7500">до 7500₽</option>
+                                    <option value="7500-15000">от 7500₽ до 15000₽</option>
+                                    <option value="15000-30000">от 15000₽ до 30000₽</option>
+                                    <option value="30000-45000">от 30000₽ до 45000₽</option>
+                                    <option value="45000+">от 45000₽</option>
                                 </select>
                             </div>
                         </div>
@@ -230,7 +246,11 @@
         </div>
     </div>
 
-    <script defer src="assets/js/main.js?v=3"></script>
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/lenis.min.js"></script>
+    <script defer src="assets/js/gsap-setup.js?v=6"></script>
+    <script defer src="assets/js/main.js?v=6"></script>
 </body>
 
 </html>

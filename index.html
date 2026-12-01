@@ -25,7 +25,7 @@
     <meta property="og:site_name" content="LevCode">
 
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.css?v=3">
+    <link rel="stylesheet" href="assets/css/main.css?v=9">
 
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -34,7 +34,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <meta name="theme-color" content="#0a0b0d">
+    <meta name="theme-color" content="#06070b">
 
     <script type="application/ld+json">
     {
@@ -46,7 +46,6 @@
       "logo": "https://levcode.ru/assets/icons/LC_favicon.svg",
       "image": "https://levcode.ru/assets/icons/icon-512.png",
       "description": "Профессиональная разработка и создание сайтов для бизнеса под ключ: продающие лендинги, многостраничные сайты, редизайн, адаптивная вёрстка и SEO-оптимизация.",
-      "priceRange": "7500 - 75000 RUB",
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "RU",
@@ -68,9 +67,7 @@
               "name": "Разработка лендинга",
               "description": "Одностраничный сайт для презентации продукта или услуги с акцентом на высокую конверсию.",
               "url": "https://levcode.ru/landing/"
-            },
-            "price": "7500",
-            "priceCurrency": "RUB"
+            }
           },
           {
             "@type": "Offer",
@@ -80,9 +77,7 @@
               "name": "Создание многостраничного сайта",
               "description": "Полноценный сайт для бизнеса с каталогом, блогом и структурой разделов под ключ.",
               "url": "https://levcode.ru/multipage/"
-            },
-            "price": "10500",
-            "priceCurrency": "RUB"
+            }
           },
           {
             "@type": "Offer",
@@ -92,9 +87,7 @@
               "name": "Разработка сайта-визитки",
               "description": "Компактный сайт для презентации компании, услуг и контактов в сети.",
               "url": "https://levcode.ru/vizitka/"
-            },
-            "price": "7500",
-            "priceCurrency": "RUB"
+            }
           },
           {
             "@type": "Offer",
@@ -104,9 +97,7 @@
               "name": "Редизайн сайта",
               "description": "Комплексное обновление визуального стиля, юзабилити и структуры существующего сайта.",
               "url": "https://levcode.ru/redesign/"
-            },
-            "price": "12000",
-            "priceCurrency": "RUB"
+            }
           },
           {
             "@type": "Offer",
@@ -116,9 +107,7 @@
               "name": "Вёрстка с макета",
               "description": "Перевод готового дизайна из Figma в чистый, быстрый и адаптивный код без потери деталей.",
               "url": "https://levcode.ru/verstka/"
-            },
-            "price": "9000",
-            "priceCurrency": "RUB"
+            }
           }
         ]
       }
@@ -140,7 +129,7 @@
         },
         {
           "@type": "Question",
-          "name": "Что входит в разработку сайта под ключ?",
+          "name": "Что входит в разработку сайта?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Полный цикл: анализ ниши и конкурентов, разработка прототипа и структуры, индивидуальный дизайн в Figma, чистая и быстрая адаптивная вёрстка под все устройства, базовая SEO-оптимизация, подключение форм обратной связи и перенос сайта на ваш хостинг."
@@ -156,10 +145,10 @@
         },
         {
           "@type": "Question",
-          "name": "Смогу ли я редактировать сайт после запуска?",
+          "name": "Можно ли корректировать проект в процессе разработки?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Да. Сайт создается с чистым, модульным кодом. Мы передаем понятные инструкции по замене текстов и изображений, а также остаемся на связи для оперативной поддержки или внесения доработок."
+            "text": "Конечно. Мы работаем поэтапно: сначала утверждаем структуру и прототип, затем переходим к дизайн-концепции и вёрстке. Вы отслеживаете прогресс на каждом шаге и можете предлагать изменения до итогового согласования."
           }
         },
         {
@@ -187,59 +176,118 @@
     <noscript>
         <div><img src="https://mc.yandex.ru/watch/111801512" style="position:absolute; left:-9999px;" alt="" /></div>
     </noscript>
-    
 </head>
 
 <body>
-    <header>
-        <nav class="nav" aria-label="Основная навигация">
-            <div class="logo"><span>Lev</span><span class="dim">Code</span><span class="bar"></span></div>
-            <div class="nav-links">
-                <a href="#works">Работы</a>
-                <div class="nav-dropdown">
-                    <a href="#services">Услуги <span class="nav-dropdown-chevron">▼</span></a>
-                    <div class="nav-dropdown-menu">
-                        <a href="landing/index.html" class="nav-dropdown-item">
-                            <span class="nav-dropdown-item-title">Лендинг</span>
-                            <span class="nav-dropdown-item-desc">Одностраничный сайт от 7 500 ₽</span>
+    <header class="site-header">
+        <span class="header__neck" aria-hidden="true"></span>
+        <div class="header__inner">
+            <a href="#top" class="logo" data-intro aria-label="LevCode — на главную">
+                <span>Lev</span><span class="dim">Code</span><span class="bar" aria-hidden="true"></span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Основная навигация">
+                <a href="#works" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Работы">Работы</span>
+                </a>
+                <div class="nav-dropdown" data-intro>
+                    <a href="#services" class="nav__link">
+                        <span class="nav__link-text" data-text="Услуги">Услуги</span>
+                        <svg class="nav-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="nav-dropdown-menu" role="menu">
+                        <a href="landing/index.html" class="nav-dropdown-item" role="menuitem">
+                            <div class="nav-dropdown-item-info">
+                                <span class="nav-dropdown-item-title">Лендинг</span>
+                                <span class="nav-dropdown-item-desc">Одностраничный сайт с высокой конверсией</span>
+                            </div>
+                            <span class="nav-dropdown-item-price">5–10 дней</span>
                         </a>
-                        <a href="multipage/index.html" class="nav-dropdown-item">
-                            <span class="nav-dropdown-item-title">Многостраничный сайт</span>
-                            <span class="nav-dropdown-item-desc">Для бизнеса и каталогов от 10 500 ₽</span>
+                        <a href="multipage/index.html" class="nav-dropdown-item" role="menuitem">
+                            <div class="nav-dropdown-item-info">
+                                <span class="nav-dropdown-item-title">Многостраничный сайт</span>
+                                <span class="nav-dropdown-item-desc">Корпоративный портал, каталог и SEO</span>
+                            </div>
+                            <span class="nav-dropdown-item-price">14–25 дней</span>
                         </a>
-                        <a href="vizitka/index.html" class="nav-dropdown-item">
-                            <span class="nav-dropdown-item-title">Сайт-визитка</span>
-                            <span class="nav-dropdown-item-desc">Компактный сайт компании от 7 500 ₽</span>
+                        <a href="vizitka/index.html" class="nav-dropdown-item" role="menuitem">
+                            <div class="nav-dropdown-item-info">
+                                <span class="nav-dropdown-item-title">Сайт-визитка</span>
+                                <span class="nav-dropdown-item-desc">Компактный сайт компании за 3–5 дней</span>
+                            </div>
+                            <span class="nav-dropdown-item-price">3–5 дней</span>
                         </a>
-                        <a href="redesign/index.html" class="nav-dropdown-item">
-                            <span class="nav-dropdown-item-title">Редизайн сайта</span>
-                            <span class="nav-dropdown-item-desc">Модернизация UX/UI от 12 000 ₽</span>
+                        <a href="redesign/index.html" class="nav-dropdown-item" role="menuitem">
+                            <div class="nav-dropdown-item-info">
+                                <span class="nav-dropdown-item-title">Редизайн сайта</span>
+                                <span class="nav-dropdown-item-desc">Модернизация UX/UI с сохранением SEO</span>
+                            </div>
+                            <span class="nav-dropdown-item-price">5–14 дней</span>
                         </a>
-                        <a href="verstka/index.html" class="nav-dropdown-item">
-                            <span class="nav-dropdown-item-title">Вёрстка из Figma</span>
-                            <span class="nav-dropdown-item-desc">Чистый адаптивный код от 9 000 ₽</span>
+                        <a href="verstka/index.html" class="nav-dropdown-item" role="menuitem">
+                            <div class="nav-dropdown-item-info">
+                                <span class="nav-dropdown-item-title">Вёрстка из Figma</span>
+                                <span class="nav-dropdown-item-desc">Чистый адаптивный код Pixel Perfect</span>
+                            </div>
+                            <span class="nav-dropdown-item-price">3–9 дней</span>
                         </a>
                     </div>
                 </div>
-                <a href="#cycle">Процесс</a>
-                <a href="#stages">Этапы</a>
-                <a href="#faq">FAQ</a>
-                <a href="#cta">Контакты</a>
+                <a href="#faq" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Вопросы">Вопросы</span>
+                </a>
+                <a href="#cta" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Контакты">Контакты</span>
+                </a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#modal" class="btn btn-primary nav-cta js-open-modal" data-intro>Обсудить проект</a>
+                <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav" data-intro>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <a href="#modal" class="btn btn-primary nav-cta js-open-modal">Обсудить проект</a>
-        </nav>
+        </div>
+
+        <div class="mobile-drawer" id="mobileNav" aria-hidden="true" data-lenis-prevent>
+            <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+                <a href="#works" class="mobile-drawer__link">Работы <span>01</span></a>
+                <div class="mobile-drawer__services">
+                    <span class="mobile-drawer__label">Услуги студии</span>
+                    <a href="landing/index.html" class="mobile-drawer__sublink"><span>Лендинг</span><span>5–10 дней</span></a>
+                    <a href="multipage/index.html" class="mobile-drawer__sublink"><span>Многостраничный сайт</span><span>14–25 дней</span></a>
+                    <a href="vizitka/index.html" class="mobile-drawer__sublink"><span>Сайт-визитка</span><span>3–5 дней</span></a>
+                    <a href="redesign/index.html" class="mobile-drawer__sublink"><span>Редизайн сайта</span><span>5–14 дней</span></a>
+                    <a href="verstka/index.html" class="mobile-drawer__sublink"><span>Вёрстка из Figma</span><span>3–9 дней</span></a>
+                </div>
+                <a href="#faq" class="mobile-drawer__link">Частые вопросы <span>03</span></a>
+                <a href="#modal" class="btn btn-primary btn-lg mobile-drawer__cta js-open-modal">Обсудить проект</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="top">
         <section class="hero">
-            <div class="siderays-bg"></div>
-            <h1>Разработка сайтов под ключ, которые<br><span class="rotate-wrap"><span class="rotate-word"
-                        id="rotateWord">продают</span><span class="cursor"></span></span></h1>
-            <p class="hero-sub">Проектируем, дизайним и разрабатываем сайты для бизнеса под ключ: от продающей структуры
-                и UX/UI дизайна до чистой вёрстки и SEO-оптимизации.</p>
-            <div class="hero-actions">
-                <a href="#services" class="btn btn-ghost btn-lg">Услуги и цены</a>
-                <a href="#modal" class="btn btn-primary btn-lg js-open-modal">Обсудить проект</a>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="siderays-bg" aria-hidden="true"></div>
+
+            <div class="hero-container">
+                <h1 data-intro-hero>
+                    Разработка сайтов для бизнеса, которые<br>
+                    <span class="rotate-wrap"><span class="rotate-word" id="rotateWord">продают</span><span class="cursor" aria-hidden="true"></span></span>
+                </h1>
+
+                <p class="hero-sub" data-intro-hero>
+                    Проектируем, дизайним и разрабатываем сайты под ключ: от продающей структуры и UX/UI в Figma до чистой вёрстки и SEO-оптимизации.
+                </p>
+
+                <div class="hero-actions" data-intro-hero>
+                    <a href="#modal" class="btn btn-primary btn-lg js-open-modal">Обсудить проект</a>
+                    <a href="#works" class="btn btn-ghost btn-lg">Смотреть работы</a>
+                </div>
             </div>
         </section>
 
@@ -264,355 +312,238 @@
             </div>
         </div>
 
-        <section id="works">
-            <div class="section-head">
+        <section class="section-block" id="works">
+            <div class="section-head" data-reveal>
                 <div>
                     <span class="section-tag">Портфолио</span>
                     <h2>Наши работы</h2>
                 </div>
+                <p>Реальные и демонстрационные проекты для ознакомления.</p>
             </div>
-            <div class="works-grid">
-                <div class="work-card" title="Кейс разработки сайта POLYN">
-                    <div class="work-thumb" style="--tint1:#1c2b2a;--tint2:#0c1211;--glow:rgba(78,158,255,.35)">
-                        <div class="thumb-body">
-                            <img src="assets/images/portfolio/POLYN.avif" alt="Кейс разработки сайта POLYN" class="work-thumb-img" loading="lazy" width="1500" height="1000">
-                        </div>
-                    </div>
-                </div>
-                <div class="work-card" title="Кейс разработки сайта детского центра «Микс»">
-                    <div class="work-thumb" style="--tint1:#0e172c;--tint2:#090d1c;--glow:rgba(78,158,255,.35)">
-                        <div class="thumb-body">
-                            <img src="assets/images/portfolio/MIX.avif" alt="Кейс разработки сайта детского центра «Микс»" class="work-thumb-img" loading="lazy" width="1500" height="1000">
-                        </div>
-                    </div>
-                </div>
+
+            <div class="works-grid" data-reveal-group>
+                <article class="work-card" data-reveal-item>
+                    <button type="button"
+                        class="work-thumb js-open-case"
+                        aria-label="Открыть превью кейса POLYN"
+                        data-case-title="Сайт бренда одежды POLYN"
+                        data-case-category="E-Commerce · Брендинг"
+                        data-case-img="assets/images/portfolio/POLYN.avif"
+                        data-case-type="multipage"
+                        data-case-desc="Разработали фирменный интернет-магазин для петербургского бренда одежды POLYN: подача дропа, каталог, лукбук, производственный блок, корзина и адаптированная мобильная версия.">
+                        <img src="assets/images/portfolio/POLYN.avif" alt="Кейс разработки сайта бренда одежды POLYN" class="work-thumb-img" loading="lazy" width="1500" height="1000">
+                        <span class="work-thumb-zoom">Увеличить превью ↗</span>
+                    </button>
+                    <h3 class="work-title">Сайт бренда одежды POLYN</h3>
+                    <span class="work-type">Интернет-магазин · Брендинг</span>
+                </article>
+
+                <article class="work-card" data-reveal-item>
+                    <button type="button"
+                        class="work-thumb js-open-case"
+                        aria-label="Открыть превью кейса детского центра «Микс»"
+                        data-case-title="Сайт детского центра «Микс»"
+                        data-case-category="Лендинг · Сфера услуг"
+                        data-case-img="assets/images/portfolio/MIX.avif"
+                        data-case-type="landing"
+                        data-case-desc="Создали дружелюбный и конверсионный сайт для центра спорта и творчества «Микс»: ясная навигация по направлениям, цены и расписание, запись на пробное занятие и мобильный интерфейс.">
+                        <img src="assets/images/portfolio/MIX.avif" alt="Кейс разработки сайта детского центра «Микс»" class="work-thumb-img" loading="lazy" width="1500" height="1000">
+                        <span class="work-thumb-zoom">Увеличить превью ↗</span>
+                    </button>
+                    <h3 class="work-title">Детский центр «Микс»</h3>
+                    <span class="work-type">Лендинг · Образование и спорт</span>
+                </article>
             </div>
         </section>
 
-        <section id="services">
-            <div class="section-head">
+        <section class="section-block" id="services">
+            <div class="section-head" data-reveal>
                 <div>
-                    <span class="section-tag">Прайс</span>
+                    <span class="section-tag">Услуги студии</span>
                     <h2>Услуги и цены</h2>
                 </div>
+                <p>Базовая стоимость по направлениям — итоговая цена и сроки фиксируются после обсуждения задач вашего проекта.</p>
             </div>
-            <div class="services-list">
 
-                <div class="service-row">
-                    <h3 class="service-name"><span class="service-num">01</span> Лендинг</h3>
-                    <div class="service-price">от 7500 ₽</div>
-                    <div class="service-desc">
-                        Одностраничный продающий сайт под ключ для презентации продукта или услуги с акцентом на максимальную конверсию.
-                        <div><a href="landing/index.html" class="service-link-btn">Подробнее об услуге →</a></div>
+            <div class="services-bento" data-reveal-group>
+                <article class="service-card" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">01</span>
+                        <span class="service-term">5–10 дней</span>
                     </div>
-                </div>
+                    <h3 class="service-name">Лендинг</h3>
+                    <p class="service-desc">Одностраничный продающий сайт для презентации продукта, акции или услуги с акцентом на максимальную конверсию.</p>
+                    <div class="service-card__footer">
+                        <div class="service-price">от 7500 ₽</div>
+                        <a href="landing/index.html" class="service-link-btn">Подробнее ↗</a>
+                    </div>
+                </article>
 
-                <div class="service-row">
-                    <h3 class="service-name"><span class="service-num">02</span> Многостраничный сайт</h3>
-                    <div class="service-price">от 10500 ₽</div>
-                    <div class="service-desc">
-                        Полноценный сайт для бизнеса с каталогом, блогом и продуманной структурой разделов под ваши задачи.
-                        <div><a href="multipage/index.html" class="service-link-btn">Подробнее об услуге →</a></div>
+                <article class="service-card" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">02</span>
+                        <span class="service-term">14–25 дней</span>
                     </div>
-                </div>
+                    <h3 class="service-name">Многостраничный сайт</h3>
+                    <p class="service-desc">Полноценный сайт с продуманной структурой разделов под ваши задачи.</p>
+                    <div class="service-card__footer">
+                        <div class="service-price">от 13000 ₽</div>
+                        <a href="multipage/index.html" class="service-link-btn">Подробнее ↗</a>
+                    </div>
+                </article>
 
-                <div class="service-row">
-                    <h3 class="service-name"><span class="service-num">03</span> Сайт-визитка</h3>
-                    <div class="service-price">от 7500 ₽</div>
-                    <div class="service-desc">
-                        Компактный и стильный сайт для официального представления компании, перечня услуг и контактов в сети.
-                        <div><a href="vizitka/index.html" class="service-link-btn">Подробнее об услуге →</a></div>
+                <article class="service-card" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">03</span>
+                        <span class="service-term">3–5 дней</span>
                     </div>
-                </div>
+                    <h3 class="service-name">Сайт-визитка</h3>
+                    <p class="service-desc">Компактный и стильный сайт для официального представления компании, исполнителя или малого бизнеса с перечнем услуг и контактов.</p>
+                    <div class="service-card__footer">
+                        <div class="service-price">от 5000 ₽</div>
+                        <a href="vizitka/index.html" class="service-link-btn">Подробнее ↗</a>
+                    </div>
+                </article>
 
-                <div class="service-row">
-                    <h3 class="service-name"><span class="service-num">04</span> Редизайн сайта</h3>
-                    <div class="service-price">от 12000 ₽</div>
-                    <div class="service-desc">
-                        Комплексное обновление визуального стиля, юзабилити и конверсионной структуры уже существующего сайта.
-                        <div><a href="redesign/index.html" class="service-link-btn">Подробнее об услуге →</a></div>
+                <article class="service-card" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">04</span>
+                        <span class="service-term">5–14 дней</span>
                     </div>
-                </div>
+                    <h3 class="service-name">Редизайн сайта</h3>
+                    <p class="service-desc">Комплексное обновление визуального стиля, юзабилити и конверсионной структуры уже существующего сайта.</p>
+                    <div class="service-card__footer">
+                        <div class="service-price">от 12000 ₽</div>
+                        <a href="redesign/index.html" class="service-link-btn">Подробнее ↗</a>
+                    </div>
+                </article>
 
-                <div class="service-row">
-                    <h3 class="service-name"><span class="service-num">05</span> Вёрстка с макета</h3>
-                    <div class="service-price">от 9000 ₽</div>
-                    <div class="service-desc">
-                        Перевод готового дизайна из Figma в чистый, быстрый и адаптивный код без потери деталей.
-                        <div><a href="verstka/index.html" class="service-link-btn">Подробнее об услуге →</a></div>
+                <article class="service-card" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">05</span>
+                        <span class="service-term">3–9 дней</span>
                     </div>
-                </div>
+                    <h3 class="service-name">Вёрстка с макета</h3>
+                    <p class="service-desc">Перевод готового дизайна из Figma в чистый, быстрый и адаптивный код без потери деталей.</p>
+                    <div class="service-card__footer">
+                        <div class="service-price">от 9000 ₽</div>
+                        <a href="verstka/index.html" class="service-link-btn">Подробнее ↗</a>
+                    </div>
+                </article>
 
-            </div>
-        </section>
+                <article class="service-card service-card-quiz" id="serviceQuiz" data-reveal-item>
+                    <div class="service-card__top">
+                        <span class="service-num">06</span>
+                        <span class="service-term">Подбор формата</span>
+                    </div>
+                    <h3 class="service-name">Не знаете, что выбрать?</h3>
+                    <p class="service-desc">Отметьте задачу — сразу подскажем оптимальный формат и примерный срок запуска:</p>
 
-        <section id="cycle">
-            <div class="section-head">
-                <div>
-                    <span class="section-tag">Подход</span>
-                    <h2>Процесс работы</h2>
-                </div>
-            </div>
-            <div class="cycle-grid">
+                    <div class="quiz-chips" role="group" aria-label="Выбор цели проекта">
+                        <button type="button" class="quiz-chip is-active" data-quiz="landing" aria-pressed="true">Лиды и реклама</button>
+                        <button type="button" class="quiz-chip" data-quiz="multipage" aria-pressed="false">Сайт компании</button>
+                        <button type="button" class="quiz-chip" data-quiz="business-card" aria-pressed="false">Визитка и прайс</button>
+                        <button type="button" class="quiz-chip" data-quiz="redesign" aria-pressed="false">Обновить старый</button>
+                        <button type="button" class="quiz-chip" data-quiz="markup" aria-pressed="false">Есть макет Figma</button>
+                    </div>
 
-                <div class="cycle-item">
-                    <div class="cycle-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-                            aria-hidden="true" focusable="false">
-                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-                            <path d="M2 2l7.586 7.586"></path>
-                            <circle cx="11" cy="11" r="2"></circle>
-                        </svg>
+                    <div class="quiz-result" aria-live="polite">
+                        <div class="quiz-result__title" id="quizRecTitle">Рекомендуем: Продающий лендинг</div>
+                        <div class="quiz-result__meta" id="quizRecMeta">от 7500 ₽ · 5–10 рабочих дней</div>
                     </div>
-                    <div class="cycle-content">
-                        <span class="cycle-index">01 / прототип и дизайн</span>
-                        <h3>Индивидуальный UX/UI дизайн</h3>
-                        <p>Разрабатываем интерактивный прототип и создаем современный продающий дизайн под ваш бренд и
-                            бизнес-задачи.</p>
-                    </div>
-                </div>
 
-                <div class="cycle-item">
-                    <div class="cycle-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-                            aria-hidden="true" focusable="false">
-                            <polyline points="16 18 22 12 16 6"></polyline>
-                            <polyline points="8 6 2 12 8 18"></polyline>
-                            <line x1="14" y1="4" x2="10" y2="20"></line>
-                        </svg>
-                    </div>
-                    <div class="cycle-content">
-                        <span class="cycle-index">02 / разработка</span>
-                        <h3>Адаптивная вёрстка и чистый код</h3>
-                        <p>Верстаем и разрабатываем сайт: высокая скорость загрузки, адаптивность под смартфоны и
-                            корректная работа на всех устройствах.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="cycle-item">
-                    <div class="cycle-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-                            aria-hidden="true" focusable="false">
-                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
-                            <polyline points="16 7 22 7 22 13"></polyline>
-                        </svg>
-                    </div>
-                    <div class="cycle-content">
-                        <span class="cycle-index">03 / продвижение</span>
-                        <h3>SEO-оптимизация сайта</h3>
-                        <p>Настраиваем техническое SEO и семантическую разметку — сайт готов привлекать целевой
-                            органический трафик из Яндекса и Google сразу после запуска.</p>
-                    </div>
-                </div>
-
+                    <a href="#modal"
+                        id="quizRecCta"
+                        class="btn btn-primary quiz-cta js-open-modal"
+                        data-type="landing"
+                        data-budget="7500-15000"
+                        data-desc="Подобрано через калькулятор: лендинг под запуск рекламы и сбор заявок.">
+                        Обсудить решение ↗
+                    </a>
+                </article>
             </div>
         </section>
 
-        <section id="stages">
-            <div class="section-head">
-                <div>
-                    <span class="section-tag">Сотрудничество</span>
-                    <h2>Этапы работы</h2>
-                </div>
-            </div>
-            <div class="stages-wrapper">
-                <div class="stages-cards">
-
-                    <div class="stage-card" data-index="0">
-                        <div class="stage-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                                <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="16" y1="13" x2="8" y2="13"></line>
-                                <line x1="16" y1="17" x2="8" y2="17"></line>
-                                <polyline points="10 9 9 9 8 9"></polyline>
-                            </svg>
-                        </div>
-                        <span class="stage-num">01</span>
-                        <span class="stage-name">БРИФ</span>
-                        <span class="stage-desc">Обсуждаем задачи бизнеса, целевую аудиторию, конкурентов и желаемый
-                            визуальный стиль будущего сайта.</span>
-                    </div>
-
-                    <div class="stage-card" data-index="1">
-                        <div class="stage-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                                <line x1="3" y1="9" x2="21" y2="9"></line>
-                                <line x1="9" y1="21" x2="9" y2="9"></line>
-                            </svg>
-                        </div>
-                        <span class="stage-num">02</span>
-                        <span class="stage-name">ПРОТОТИП</span>
-                        <span class="stage-desc">Создаём логическую структуру страниц, пишем продающие тексты и
-                            согласовываем макет до начала дизайна.</span>
-                    </div>
-
-                    <div class="stage-card" data-index="2">
-                        <div class="stage-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <circle cx="13.5" cy="6.5" r=".5"></circle>
-                                <circle cx="17.5" cy="10.5" r=".5"></circle>
-                                <circle cx="8.5" cy="7.5" r=".5"></circle>
-                                <circle cx="6.5" cy="12.5" r=".5"></circle>
-                                <path
-                                    d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.836-.437-1.124-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <span class="stage-num">03</span>
-                        <span class="stage-name">ДИЗАЙН</span>
-                        <span class="stage-desc">Разрабатываем индивидуальный визуал в Figma, который подчеркивает
-                            статус компании и повышает доверие.</span>
-                    </div>
-
-                    <div class="stage-card" data-index="3">
-                        <div class="stage-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <polyline points="16 18 22 12 16 6"></polyline>
-                                <polyline points="8 6 2 12 8 18"></polyline>
-                                <line x1="14" y1="4" x2="10" y2="20"></line>
-                            </svg>
-                        </div>
-                        <span class="stage-num">04</span>
-                        <span class="stage-name">РАЗРАБОТКА</span>
-                        <span class="stage-desc">Адаптивная вёрстка сайта, программирование логики, оптимизация скорости
-                            и проверка на всех смартфонах.</span>
-                    </div>
-
-                    <div class="stage-card" data-index="4">
-                        <div class="stage-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <path
-                                    d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
-                                </path>
-                                <path
-                                    d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
-                                </path>
-                                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
-                                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-                            </svg>
-                        </div>
-                        <span class="stage-num">05</span>
-                        <span class="stage-name">ЗАПУСК</span>
-                        <span class="stage-desc">Размещаем сайт на надёжном хостинге, настраиваем домен, SSL и
-                            подключаем счётчики Яндекс.Метрики.</span>
-                    </div>
-                </div>
-
-                <div class="stages-progress-container">
-                    <div class="stages-progress-track">
-                        <div class="stages-progress-fill" id="stagesProgressFill"></div>
-                        <div class="progress-node active" id="pnode-0" style="left: 0%;">
-                            <div class="node-inner"></div>
-                        </div>
-                        <div class="progress-node" id="pnode-1" style="left: 25%;">
-                            <div class="node-inner"></div>
-                        </div>
-                        <div class="progress-node" id="pnode-2" style="left: 50%;">
-                            <div class="node-inner"></div>
-                        </div>
-                        <div class="progress-node" id="pnode-3" style="left: 75%;">
-                            <div class="node-inner"></div>
-                        </div>
-                        <div class="progress-node" id="pnode-4" style="left: 100%;">
-                            <div class="node-inner"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="faq">
-            <div class="section-head">
-                <div>
+        <section class="section-block" id="faq">
+            <div class="faq-layout">
+                <div class="faq-aside" data-reveal>
                     <span class="section-tag">FAQ</span>
                     <h2>Частые вопросы</h2>
-                </div>
-                <p>Всё, что нужно знать о процессе разработки, сроках, оплате и поддержке сайта.</p>
-            </div>
-            <div class="faq">
-                <div class="faq-item open">
-                    <h3>
-                        <button type="button" class="faq-q" id="faq-q0" aria-expanded="true" aria-controls="faq-a0">
-                            <span>Сколько времени занимает разработка сайта?</span>
-                            <span class="faq-ic" aria-hidden="true"></span>
-                        </button>
-                    </h3>
-                    <div class="faq-a" id="faq-a0" role="region" aria-labelledby="faq-q0">
-                        <div>
-                            <p>Сроки зависят от объёма и сложности проекта: создание конверсионного лендинга или сайта-визитки обычно занимает от 5 до 10 рабочих дней. Разработка многостраничного корпоративного сайта — от 14 до 25 рабочих дней. Точные сроки фиксируются перед стартом работ.</p>
-                        </div>
+                    <p>Всё, что нужно знать о процессе разработки, сроках, оплате и дальнейшей поддержке вашего сайта.</p>
+                    <div class="faq-aside-card">
+                        <span>Нужна точная оценка или консультация по вашей нише?</span>
+                        <a href="#modal" class="btn btn-ghost js-open-modal">Задать вопрос студии ↗</a>
                     </div>
                 </div>
 
-                <div class="faq-item">
-                    <h3>
-                        <button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
-                            <span>Что входит в разработку сайта под ключ?</span>
-                            <span class="faq-ic" aria-hidden="true"></span>
-                        </button>
-                    </h3>
-                    <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
-                        <div>
-                            <p>Полный цикл: анализ ниши и конкурентов, разработка прототипа и структуры, индивидуальный дизайн в Figma, чистая и быстрая адаптивная вёрстка под все устройства, базовая SEO-оптимизация, подключение форм обратной связи и перенос сайта на ваш хостинг.</p>
+                <div class="faq" data-reveal>
+                    <div class="faq-item open">
+                        <h3>
+                            <button type="button" class="faq-q" id="faq-q0" aria-expanded="true" aria-controls="faq-a0">
+                                <span>Сколько времени занимает разработка сайта?</span>
+                                <span class="faq-ic" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="faq-a" id="faq-a0" role="region" aria-labelledby="faq-q0">
+                            <div>
+                                <p>Сроки зависят от объёма и сложности проекта: создание конверсионного лендинга или сайта-визитки обычно занимает от 5 до 10 рабочих дней. Разработка многостраничного корпоративного сайта — от 14 до 25 рабочих дней. Точные сроки фиксируются перед стартом работ.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="faq-item">
-                    <h3>
-                        <button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
-                            <span>Как происходит оплата и есть ли договор?</span>
-                            <span class="faq-ic" aria-hidden="true"></span>
-                        </button>
-                    </h3>
-                    <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
-                        <div>
-                            <p>Работаем официально с фиксацией этапов, стоимости и сроков. Оплата поэтапная: 50% аванс перед началом проектирования и дизайна, и оставшиеся 50% только после полной готовности, демонстрации и тестирования готового сайта.</p>
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                                <span>Что входит в разработку сайта?</span>
+                                <span class="faq-ic" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                            <div>
+                                <p>Полный цикл: анализ ниши и конкурентов, разработка прототипа и структуры, индивидуальный дизайн в Figma, чистая и быстрая адаптивная вёрстка под все устройства, базовая SEO-оптимизация, подключение форм обратной связи и перенос сайта на ваш хостинг.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="faq-item">
-                    <h3>
-                        <button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
-                            <span>Смогу ли я редактировать сайт после запуска?</span>
-                            <span class="faq-ic" aria-hidden="true"></span>
-                        </button>
-                    </h3>
-                    <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
-                        <div>
-                            <p>Да. Сайт создается с чистым, модульным кодом. Мы передаем понятные инструкции по замене текстов и изображений, а также остаемся на связи для оперативной поддержки или внесения доработок.</p>
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                                <span>Как происходит оплата и есть ли договор?</span>
+                                <span class="faq-ic" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                            <div>
+                                <p>Работаем официально с фиксацией этапов, стоимости и сроков. Оплата поэтапная: 50% аванс перед началом проектирования и дизайна, и оставшиеся 50% только после полной готовности, демонстрации и тестирования готового сайта.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="faq-item">
-                    <h3>
-                        <button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
-                            <span>Что нужно для старта проекта?</span>
-                            <span class="faq-ic" aria-hidden="true"></span>
-                        </button>
-                    </h3>
-                    <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
-                        <div>
-                            <p>Достаточно нажать «Обсудить проект» и кратко описать задачу. Если у вас уже есть логотип, тексты или примеры сайтов, которые нравятся — отлично. Если материалов нет, мы поможем сформировать бриф и составить продающую структуру с нуля.</p>
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                                <span>Можно ли корректировать проект в процессе разработки?</span>
+                                <span class="faq-ic" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                            <div>
+                                <p>Конечно. Мы работаем поэтапно: сначала утверждаем структуру и прототип, затем переходим к дизайн-концепции и вёрстке. Вы отслеживаете прогресс на каждом шаге и можете предлагать изменения до итогового согласования.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>
+                            <button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                                <span>Что нужно для старта проекта?</span>
+                                <span class="faq-ic" aria-hidden="true"></span>
+                            </button>
+                        </h3>
+                        <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+                            <div>
+                                <p>Достаточно нажать «Обсудить проект» и кратко описать задачу. Если у вас уже есть логотип, тексты или примеры сайтов, которые нравятся — отлично. Если материалов нет, мы поможем сформировать бриф и составить продающую структуру с нуля.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -620,44 +551,45 @@
         </section>
 
         <section class="cta-section" id="cta">
-            <div class="cta-box">
-                <span class="cta-tag mono">— 10% на первый заказ</span>
-                <h2>Проект со скидкой 10%</h2>
-                <p>Расскажите о задаче — предложим оптимальное решение под ваш бюджет и зафиксируем скидку на весь
-                    проект.</p>
+            <div class="cta-box" data-reveal>
+                <div class="cta-copy">
+                    <h2>Проект со скидкой 10%</h2>
+                    <p>Расскажите о задаче — предложим оптимальное решение под ваш бюджет и зафиксируем скидку на весь проект.</p>
+                </div>
                 <a href="#modal" class="btn btn-primary btn-lg js-open-modal">Обсудить проект со скидкой</a>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="footer-top">
             <div class="footer-brand">
-                <div class="logo"><span>Lev</span><span class="dim">Code</span><span class="bar"></span></div>
-                <p>Веб-студия полного цикла в России: проектирование, дизайн, вёрстка и SEO-продвижение сайтов для
-                    бизнеса.</p>
+                <a href="#top" class="logo" aria-label="LevCode — вверх">
+                    <span>Lev</span><span class="dim">Code</span><span class="bar" aria-hidden="true"></span>
+                </a>
+                <p>Веб-студия полного цикла в России: проектирование, дизайн, вёрстка и SEO-продвижение сайтов для бизнеса.</p>
             </div>
-            <div class="footer-links">
-                <div class="footer-col">
-                    <h4>Услуги</h4>
-                    <a href="landing/index.html">Разработка лендингов</a>
-                    <a href="multipage/index.html">Многостраничные сайты</a>
-                    <a href="vizitka/index.html">Сайты-визитки</a>
-                    <a href="redesign/index.html">Редизайн сайтов</a>
-                    <a href="verstka/index.html">Вёрстка из Figma</a>
-                </div>
-                <div class="footer-col">
-                    <h4>Навигация</h4>
-                    <a href="#works">Работы</a>
-                    <a href="#cycle">Процесс</a>
-                    <a href="#stages">Этапы работы</a>
-                    <a href="#faq">Частые вопросы</a>
-                    <a href="#modal" class="js-open-modal">Обсудить проект</a>
-                </div>
+
+            <div class="footer-col">
+                <h4>Услуги</h4>
+                <a href="landing/index.html">Разработка лендингов</a>
+                <a href="multipage/index.html">Многостраничные сайты</a>
+                <a href="vizitka/index.html">Сайты-визитки</a>
+                <a href="redesign/index.html">Редизайн сайтов</a>
+                <a href="verstka/index.html">Вёрстка из Figma</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <a href="#works">Работы</a>
+                <a href="#services">Услуги</a>
+                <a href="#faq">Частые вопросы</a>
+                <a href="#modal" class="js-open-modal">Обсудить проект</a>
             </div>
         </div>
+
         <div class="footer-bottom">
-            <span>© 2026 LevCode — разработка сайтов для бизнеса. Не является публичной офертой.</span>
+            <span>© 2026 LevCode – Все права защищены</span>
             <div class="footer-bottom-links">
                 <a href="policy.html">Политика конфиденциальности</a>
                 <a href="privacy.html">Согласие на обработку данных</a>
@@ -667,14 +599,33 @@
         </div>
     </footer>
 
+    <!-- Case Study Lightbox Modal -->
+    <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle">
+        <div class="modal-container modal-container--wide" data-lenis-prevent>
+            <button type="button" class="modal-close" aria-label="Закрыть превью кейса">&times;</button>
+            <div class="modal-content">
+                <span class="section-tag" id="caseModalCategory">Кейс</span>
+                <div class="modal-title" id="caseModalTitle">Детали проекта</div>
+                <div class="case-modal-img-wrap">
+                    <img src="" alt="" id="caseModalImg" class="case-modal-img">
+                </div>
+                <p class="modal-desc" id="caseModalDesc"></p>
+                <div class="case-modal-footer">
+                    <span class="mono" style="font-size: 12.5px; color: var(--text-faint);">LevCode · Проектирование, дизайн и разработка</span>
+                    <a href="#modal" id="caseModalCta" class="btn btn-primary js-open-modal" data-type="landing">Хочу похожий проект ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Inquiry Modal -->
     <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-container" data-lenis-prevent>
-            <button class="modal-close" aria-label="Закрыть модальное окно">&times;</button>
+            <button type="button" class="modal-close" aria-label="Закрыть модальное окно">&times;</button>
             <div class="modal-content">
                 <span class="section-tag">Связь</span>
-                <div class="modal-title" id="modalTitle">Обсудить проект и расчет стоимости</div>
-                <p class="modal-desc">Оставьте заявку, и мы свяжемся с вами в течение рабочего дня для консультации и
-                    расчета цены.</p>
+                <div class="modal-title" id="modalTitle">Обсудить проект и расчёт стоимости</div>
+                <p class="modal-desc">Оставьте заявку, и мы свяжемся с вами в течение рабочего дня для консультации и расчёта цены.</p>
                 <form class="modal-form" id="projectForm">
                     <div class="form-group">
                         <label for="f-name">Имя</label>
@@ -682,8 +633,7 @@
                     </div>
                     <div class="form-group">
                         <label for="f-contact">Telegram или email</label>
-                        <input type="text" id="f-contact" name="contact" placeholder="@LevCode или LevCode@example.com"
-                            required>
+                        <input type="text" id="f-contact" name="contact" placeholder="@LevCode или LevCode@example.com" required>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
@@ -705,10 +655,11 @@
                             <div class="select-wrapper">
                                 <select id="f-budget" name="budget" required>
                                     <option value="" disabled selected hidden>Укажите бюджет</option>
-                                    <option value="7500">до 7500 ₽</option>
-                                    <option value="7500-15000">от 7500 ₽ до 15000 ₽</option>
-                                    <option value="15000-30000">от 15000 ₽ до 30000 ₽</option>
-                                    <option value="other">другое/обсуждаемо</option>
+                                    <option value="7500">до 7500₽</option>
+                                    <option value="7500-15000">от 7500₽ до 15000₽</option>
+                                    <option value="15000-30000">от 15000₽ до 30000₽</option>
+                                    <option value="30000-45000">от 30000₽ до 45000₽</option>
+                                    <option value="45000+">от 45000₽</option>
                                 </select>
                             </div>
                         </div>
@@ -726,11 +677,13 @@
         </div>
     </div>
 
+    <script defer src="assets/js/gsap.min.js"></script>
+    <script defer src="assets/js/ScrollTrigger.min.js"></script>
     <script defer src="assets/js/lenis.min.js"></script>
-    <script defer src="assets/js/main.js?v=3"></script>
+    <script defer src="assets/js/gsap-setup.js?v=7"></script>
+    <script defer src="assets/js/main.js?v=7"></script>
     <script defer src="assets/js/ogl.umd.js"></script>
-    <script defer src="assets/js/siderays-vanilla.js"></script>
-
+    <script defer src="assets/js/siderays-vanilla.js?v=7"></script>
 </body>
 
 </html>

@@ -8,7 +8,7 @@
     <meta name="robots" content="noindex, follow">
 
     <link rel="stylesheet" href="/assets/css/fonts.css">
-    <link rel="stylesheet" href="/assets/css/main.css?v=3">
+    <link rel="stylesheet" href="/assets/css/main.css?v=6">
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,54 +17,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
     <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0a0b0d">
-
-    <style>
-        .error-section {
-            min-height: 80vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 120px 24px 60px;
-            position: relative;
-        }
-
-        .error-code {
-            font-family: 'Unbounded', sans-serif;
-            font-size: clamp(80px, 16vw, 180px);
-            font-weight: 900;
-            line-height: 1;
-            letter-spacing: -0.04em;
-            background: linear-gradient(135deg, #f2f3f5 20%, var(--accent) 70%, rgba(78, 158, 255, 0.2) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 16px;
-            text-shadow: 0 0 80px rgba(78, 158, 255, 0.25);
-        }
-
-        .error-title {
-            font-size: clamp(24px, 4vw, 36px);
-            font-weight: 700;
-            margin-bottom: 16px;
-        }
-
-        .error-desc {
-            color: var(--text-dim);
-            font-size: clamp(15px, 2vw, 18px);
-            max-width: 520px;
-            margin: 0 auto 36px;
-            line-height: 1.6;
-        }
-
-        .error-actions {
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-    </style>
+    <meta name="theme-color" content="#06070b">
 
     <script type="text/javascript">
         (function (m, e, t, r, i, k, a) {
@@ -79,40 +32,76 @@
     <noscript>
         <div><img src="https://mc.yandex.ru/watch/111801512" style="position:absolute; left:-9999px;" alt="" /></div>
     </noscript>
-    
 </head>
 
 <body>
-    <header>
-        <nav class="nav" aria-label="Основная навигация">
-            <a href="/" class="logo"><span>Lev</span><span class="dim">Code</span><span class="bar"></span></a>
-            <div class="nav-links">
-                <a href="/#services">Услуги</a>
-                <a href="/#cycle">Процесс</a>
-                <a href="/#stages">Этапы</a>
-                <a href="/#cta">Контакты</a>
+    <header class="site-header">
+        <span class="header__neck" aria-hidden="true"></span>
+        <div class="header__inner">
+            <a href="/" class="logo" data-intro aria-label="LevCode — на главную">
+                <span>Lev</span><span class="dim">Code</span><span class="bar" aria-hidden="true"></span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Основная навигация">
+                <a href="/#works" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Работы">Работы</span>
+                </a>
+                <a href="/#services" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Услуги">Услуги</span>
+                </a>
+                <a href="/#faq" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Вопросы">Вопросы</span>
+                </a>
+                <a href="/#cta" class="nav__link" data-intro>
+                    <span class="nav__link-text" data-text="Контакты">Контакты</span>
+                </a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="/#modal" class="btn btn-primary nav-cta" data-intro>Обсудить проект</a>
+                <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav" data-intro>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <a href="/#modal" class="btn btn-primary nav-cta">Обсудить проект</a>
-        </nav>
+        </div>
+
+        <div class="mobile-drawer" id="mobileNav" aria-hidden="true" data-lenis-prevent>
+            <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+                <a href="/" class="mobile-drawer__link">На главную <span>00</span></a>
+                <a href="/#works" class="mobile-drawer__link">Работы <span>01</span></a>
+                <a href="/#services" class="mobile-drawer__link">Услуги и цены <span>02</span></a>
+                <a href="/#modal" class="btn btn-primary btn-lg mobile-drawer__cta">Обсудить проект</a>
+            </nav>
+        </div>
     </header>
 
     <main>
         <section class="error-section">
-            <div class="error-code">404</div>
-            <h1 class="error-title">Страница не найдена</h1>
-            <p class="error-desc">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="error-code" data-intro-hero>404</div>
+            <h1 class="error-title" data-intro-hero>Страница не найдена</h1>
+            <p class="error-desc" data-intro-hero>
                 Возможно, адрес набран с ошибкой, страница была удалена или перемещена по новому адресу.
             </p>
-            <div class="error-actions">
-                <a href="/" class="btn btn-primary btn-lg">На главную</a>
+            <div class="error-actions" data-intro-hero>
+                <a href="/" class="btn btn-light btn-lg btn-dual">
+                    <span>На главную</span>
+                    <span class="btn-dual__icon" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                </a>
                 <a href="/#services" class="btn btn-ghost btn-lg">Услуги и цены</a>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="footer-bottom">
-            <span>© 2026 LevCode — разработка сайтов для бизнеса. Не является публичной офертой.</span>
+            <span>© 2026 LevCode – Все права защищены</span>
             <div class="footer-bottom-links">
                 <a href="/policy.html">Политика конфиденциальности</a>
                 <a href="/privacy.html">Согласие на обработку данных</a>
@@ -121,7 +110,12 @@
             </div>
         </div>
     </footer>
-    <script defer src="/assets/js/main.js?v=3"></script>
+
+    <script defer src="/assets/js/gsap.min.js"></script>
+    <script defer src="/assets/js/ScrollTrigger.min.js"></script>
+    <script defer src="/assets/js/lenis.min.js"></script>
+    <script defer src="/assets/js/gsap-setup.js?v=6"></script>
+    <script defer src="/assets/js/main.js?v=6"></script>
 </body>
 
 </html>
